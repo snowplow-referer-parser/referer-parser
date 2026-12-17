@@ -3567,6 +3567,12 @@ search:
 
   # Add Scour.com
 
+  Search by Hottub:
+    parameters:
+      - q
+    domains:
+      - hottub.tech
+
   Search This:
     parameters:
       - q
